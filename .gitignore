@@ -1,0 +1,44 @@
+```
+# PlatformIO build artifacts
+.piolibdeps/
+.platformio/
+*.elf
+*.bin
+*.hex
+*.map
+*.partitions.bin
+*.bootloader.bin
+
+# Build directories
+build/
+dist/
+.sconsign.dblite
+.pioenvs/
+.firmware/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Python artifacts (if any Python scripts are used)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+```
